@@ -1,0 +1,11 @@
+{
+  "resource": "users",
+  "count": 15,
+  "fields": {
+    "id": "uuid",
+    "name": "fullName",
+    "email": "email",
+    "avatar": "avatar",
+    "joinedAt": "pastDate"
+  }
+}
